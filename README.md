@@ -2,6 +2,10 @@
 
 Fluxa is a CacheHacks Software Track working prototype: an AI-assisted procurement war room that helps hardware teams protect critical builds from supplier, tariff, and shipping shocks.
 
+## Live Demo
+
+[Open Fluxa on Vercel](https://fluxa-procurement-war-room.vercel.app)
+
 ## Inspiration
 
 A hardware startup is two weeks away from shipping its first customer pilot.
